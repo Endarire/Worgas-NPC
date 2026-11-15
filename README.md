@@ -1,5 +1,7 @@
 # Worgas NPC: flysoup's Wild Mage NPC for oBG2, BG2EE, and EET
 
+Thanks to Claude for the technical updates!
+
 Worgas is an intentionally insane eyeball-focused CN Wild Mage.
 
 The author has seemingly abandoned the project.  Hosted on GitHub for posterity.  (Throughout the years, Spellhold Studios has periodically gone down.)
